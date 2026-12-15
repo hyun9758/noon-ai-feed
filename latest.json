@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T17:40:08.670Z",
+  "generatedAt": "2026-12-15T21:50:21.102Z",
   "source": "Hugging Face Daily Papers API",
   "window": {
-    "from": "2026-12-02",
-    "to": "2026-12-15",
+    "from": "2026-12-03",
+    "to": "2026-12-16",
     "days": 14
   },
   "note": "추천 수(upvotes) 내림차순. 초록은 원문 그대로이므로 요약의 근거로 쓸 것.",
@@ -14,7 +14,7 @@
       "url": "https://arxiv.org/abs/2612.05429",
       "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
       "abstract": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).",
-      "upvotes": 193,
+      "upvotes": 194,
       "authors": [
         "Jintao Zhang",
         "Kai Jiang",
@@ -25,7 +25,7 @@
         "_id": "628735cbc83a2d6ab8d14a66",
         "name": "Tsinghua",
         "fullname": "Tsinghua University",
-        "avatar": "https://www.gravatar.com/avatar/6c5c1441e3283e7543342e59277ea219?d=retro&size=100"
+        "avatar": "/avatars/628735cbc83a2d6ab8d14a66.svg"
       },
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "featuredOn": "2026-12-08"
@@ -35,7 +35,7 @@
       "url": "https://arxiv.org/abs/2612.11844",
       "title": "Coding2Anything",
       "abstract": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review representative systems, methods, and benchmarks across seven domains, examining what generated code controls, how it is executed, and how its outcomes are evaluated. Our analysis distinguishes successful execution from task completion and examines whether requirements are preserved across revisions. By bringing these findings together, we aim to clarify what these systems share as a generative paradigm. We close with a brief outlook on how this paradigm might support interactive worlds that evolve during use and physical workflows that adapt to new observations.",
-      "upvotes": 159,
+      "upvotes": 162,
       "authors": [
         "Ke Wang",
         "Jingtong Tan",
@@ -73,32 +73,11 @@
       "featuredOn": "2026-12-04"
     },
     {
-      "arxiv": "2612.02428",
-      "url": "https://arxiv.org/abs/2612.02428",
-      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
-      "abstract": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as a fixed clip before generation (3a) or streamed from an evolving state (3b). Synthesizing over 340 works and comparing 72 representative systems across tiers 1-3, we examine why this shift is happening now (physics, memory, iteration cost), why completing coarse proxies generatively remains attractive where rasterization requires finished 3D assets, and what separates 2026 systems from 2023 pipelines: persistent programmatic state, native clay references in commercial models, and real-time streaming. We then review interfaces, proxy interpretation, training, streaming, adherence evaluation, and the conditions under which this separation would fold back toward end-to-end generation.",
-      "upvotes": 126,
-      "authors": [
-        "Xinye Li",
-        "Liuzhou Zhang",
-        "Te Sun"
-      ],
-      "authorCount": 42,
-      "organization": {
-        "_id": "6b0fa9bd9f0e5ec9335c85de",
-        "name": "CUHKUni",
-        "fullname": "The Chinese University of Hong Kong",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65df4f5af3efe60b06ea1409/cvy-PxjCrktY136NviN4E.png"
-      },
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "featuredOn": "2026-12-02"
-    },
-    {
       "arxiv": "2612.05086",
       "url": "https://arxiv.org/abs/2612.05086",
       "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
       "abstract": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we present Seoul World Model 2 (SWM2), an agentic world simulator that makes these decisions from a natural-language query and observes the city from street level to aerial views. Its agentic workflow derives scenario constraints from terrain, building, and other geospatial records, and plans a camera route at the altitude the scenario calls for. It then edits the retrieved references into a simulation draft that shows the scenario's extent and progression while preserving the surrounding cityscape, and the world model synthesizes the dynamics between these states. To observe the city from above, we synthesize flight videos from sparse aerial panoramas. The world model is trained jointly on aerial and street-level videos, with camera motion normalized to a shared scale so that the same camera control applies at both altitudes. SWM2 reduces street-level FVD by 27.3% and aerial camera error by 65.9% relative to SWM1. It also achieves the best simulation performance among the evaluated video world models and video editing models.",
-      "upvotes": 122,
+      "upvotes": 123,
       "authors": [
         "Geon Yeong Park",
         "Gayoung Lee",
@@ -119,7 +98,7 @@
       "url": "https://arxiv.org/abs/2612.11222",
       "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
       "abstract": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic measurements, an LLM server agent turns each natural-language what-if request into an executable program and corrects it based on the simulated outcome, while client agents drive the surrounding vehicles and react only to what they observe. A video generator conditioned on the simulated state and street-view images renders this world from any vehicle, starting at any moment, and the Consensus Cache stores vehicle and scene appearance so that independently generated views show one consistent world. Grounding traffic as well as streets turns a world model into a tool for what-if questions about a real city, such as how drivers would make way for an approaching ambulance.",
-      "upvotes": 120,
+      "upvotes": 121,
       "authors": [
         "Hyunwook Choi",
         "Jungho Lee",
@@ -136,32 +115,51 @@
       "featuredOn": "2026-12-08"
     },
     {
-      "arxiv": "2612.02442",
-      "url": "https://arxiv.org/abs/2612.02442",
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "abstract": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+      "arxiv": "2612.16318",
+      "url": "https://arxiv.org/abs/2612.16318",
+      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "abstract": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains. Model weights are available at https://huggingface.co/inclusionAI/LingSante-3.1-flash.",
       "upvotes": 118,
       "authors": [
-        "Zezi Zeng",
-        "Yuke Zhao",
-        "Muzhao Tian"
+        "LingSante Team"
       ],
-      "authorCount": 10,
+      "authorCount": 1,
       "organization": {
-        "_id": "68151d0f51add3813f3f7d1b",
-        "name": "MicrosoftResearch",
-        "fullname": "Microsoft Research",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6529a4f2f1205983224fa513/PeuVr7jSuJflmDBBGxoDX.png"
+        "_id": "67aea5c8f086ab0f70ed97c9",
+        "name": "inclusionAI",
+        "fullname": "inclusionAI",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/662e1f9da266499277937d33/fyKuazRifqiaIO34xrhhm.jpeg"
       },
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "featuredOn": "2026-12-02"
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "featuredOn": "2026-12-14"
+    },
+    {
+      "arxiv": "2612.17181",
+      "url": "https://arxiv.org/abs/2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
+      "upvotes": 117,
+      "authors": [
+        "Junwei He",
+        "Hongbo Ma",
+        "Qinfeng Xiao"
+      ],
+      "authorCount": 29,
+      "organization": {
+        "_id": "6b1b88f60400e55eb91d4fb2",
+        "name": "Halley-Lab",
+        "fullname": "Halley-Lab",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/636d2965a756aeb5c4af05e5/qXbxGHz8ZcHWD3n3s46T4.png"
+      },
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "featuredOn": "2026-12-11"
     },
     {
       "arxiv": "2612.04362",
       "url": "https://arxiv.org/abs/2612.04362",
       "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
       "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
-      "upvotes": 115,
+      "upvotes": 116,
       "authors": [
         "Chengyang Li",
         "Bai Xu",
@@ -176,25 +174,6 @@
       },
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "featuredOn": "2026-12-03"
-    },
-    {
-      "arxiv": "2612.16318",
-      "url": "https://arxiv.org/abs/2612.16318",
-      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-      "abstract": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains. Model weights are available at https://huggingface.co/inclusionAI/LingSante-3.1-flash.",
-      "upvotes": 113,
-      "authors": [
-        "LingSante Team"
-      ],
-      "authorCount": 1,
-      "organization": {
-        "_id": "67aea5c8f086ab0f70ed97c9",
-        "name": "inclusionAI",
-        "fullname": "inclusionAI",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/662e1f9da266499277937d33/fyKuazRifqiaIO34xrhhm.jpeg"
-      },
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "featuredOn": "2026-12-14"
     },
     {
       "arxiv": "2612.03216",
@@ -239,6 +218,27 @@
       "featuredOn": "2026-12-04"
     },
     {
+      "arxiv": "2612.06322",
+      "url": "https://arxiv.org/abs/2612.06322",
+      "title": "Agentic Geometric Perception",
+      "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
+      "upvotes": 99,
+      "authors": [
+        "Seokju Cho",
+        "Chan Hee Song",
+        "Abhishek Badki"
+      ],
+      "authorCount": 16,
+      "organization": {
+        "_id": "60262b67268c201cdc8b7d43",
+        "name": "nvidia",
+        "fullname": "NVIDIA",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65df9200dc3292a8983e5017/Vs5FPVCH-VZBipV3qKTuy.png"
+      },
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "featuredOn": "2026-12-04"
+    },
+    {
       "arxiv": "2612.17172",
       "url": "https://arxiv.org/abs/2612.17172",
       "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
@@ -260,53 +260,11 @@
       "featuredOn": "2026-12-11"
     },
     {
-      "arxiv": "2612.06322",
-      "url": "https://arxiv.org/abs/2612.06322",
-      "title": "Agentic Geometric Perception",
-      "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
-      "upvotes": 98,
-      "authors": [
-        "Seokju Cho",
-        "Chan Hee Song",
-        "Abhishek Badki"
-      ],
-      "authorCount": 16,
-      "organization": {
-        "_id": "60262b67268c201cdc8b7d43",
-        "name": "nvidia",
-        "fullname": "NVIDIA",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65df9200dc3292a8983e5017/Vs5FPVCH-VZBipV3qKTuy.png"
-      },
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "featuredOn": "2026-12-04"
-    },
-    {
-      "arxiv": "2612.17181",
-      "url": "https://arxiv.org/abs/2612.17181",
-      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
-      "upvotes": 96,
-      "authors": [
-        "Junwei He",
-        "Hongbo Ma",
-        "Qinfeng Xiao"
-      ],
-      "authorCount": 29,
-      "organization": {
-        "_id": "6b1b88f60400e55eb91d4fb2",
-        "name": "Halley-Lab",
-        "fullname": "Halley-Lab",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/636d2965a756aeb5c4af05e5/qXbxGHz8ZcHWD3n3s46T4.png"
-      },
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "featuredOn": "2026-12-11"
-    },
-    {
       "arxiv": "2612.14777",
       "url": "https://arxiv.org/abs/2612.14777",
       "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
       "abstract": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric framework for generative rendering. At its core, InstRoPE extends conventional rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform. By defining a fixed anchor for each object in world coordinates, InstRoPE enables attention to reason about observations in consistent object-centric reference coordinates. To support training and evaluation for generative rendering, we construct HyperScene, a dataset of real artist-modeled indoor scenes with complete instance-level meshes and annotations. It includes short (5--15 s) and long (1--2 min) rendered videos featuring static and dynamic objects, with physically simulated object motion. We verify our design on MiniMax-H3 and Wan2.1-I2V-14B. Object Anchor achieves state-of-the-art object consistency and camera following among open-source models on PROWBench. Project page: https://genuxtech.com/research/object-anchor/",
-      "upvotes": 94,
+      "upvotes": 96,
       "authors": [
         "Liujia Ma",
         "Yiming Hao",
@@ -320,6 +278,48 @@
         "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6b112aac8bea6949161c2b7e/_LEQOFNMaUXelbUx0sKJb.png"
       },
       "publishedAt": "2026-12-09T00:00:00.000Z",
+      "featuredOn": "2026-12-11"
+    },
+    {
+      "arxiv": "2612.18501",
+      "url": "https://arxiv.org/abs/2612.18501",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "abstract": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we evaluate 20 model-harness configurations across 1,200 autonomous research runs, with a six-hour budget per task. AI agents advance beyond established research references on 30 of the 41 open problems. Agents are more successful at advancing existing results through rigorous proofs and certified computations than through new constructions or optimization. Beyond benchmark performance, these experiments yield 35 new scientific results identified through independent verification and literature comparison. Among them, agents establish optimal distances for seven quantum error-correcting code-table entries, rigorously prove the existence of periodic three-body orbits, and construct a configuration of five equal positive charges with more equilibrium points than conjectured by Maxwell.",
+      "upvotes": 94,
+      "authors": [
+        "Yixiong Chen",
+        "Yue Ma",
+        "Shujia Liang"
+      ],
+      "authorCount": 73,
+      "organization": {
+        "_id": "6aed1790f5918fc6be9310ad",
+        "name": "OpenPhysics-Bench",
+        "fullname": "OpenRSI-Physics",
+        "avatar": "/avatars/6aed1790f5918fc6be9310ad.svg"
+      },
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "featuredOn": "2026-12-15"
+    },
+    {
+      "arxiv": "2612.17246",
+      "url": "https://arxiv.org/abs/2612.17246",
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "abstract": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the task, and a donor model may supply an item-specific clue. We therefore assess reuse by asking how recipients perform on new inputs, whether they still need the donor at inference, and which original capabilities they retain. We also review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs. Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.",
+      "upvotes": 93,
+      "authors": [
+        "Fei Shen",
+        "Linrui Xu",
+        "Chuancheng Shi"
+      ],
+      "authorCount": 14,
+      "organization": {
+        "_id": "6508ab2b349930913196378b",
+        "name": "NationalUniversityofSingapore",
+        "fullname": "National University of Singapore",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/630ca0817dacb93b33506ce7/ZYUmpSMsa5Whihw3me2Bw.png"
+      },
+      "publishedAt": "2026-12-10T00:00:00.000Z",
       "featuredOn": "2026-12-11"
     },
     {
@@ -337,27 +337,6 @@
       "organization": null,
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "featuredOn": "2026-12-08"
-    },
-    {
-      "arxiv": "2612.17246",
-      "url": "https://arxiv.org/abs/2612.17246",
-      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
-      "abstract": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the task, and a donor model may supply an item-specific clue. We therefore assess reuse by asking how recipients perform on new inputs, whether they still need the donor at inference, and which original capabilities they retain. We also review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs. Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.",
-      "upvotes": 90,
-      "authors": [
-        "Fei Shen",
-        "Linrui Xu",
-        "Chuancheng Shi"
-      ],
-      "authorCount": 14,
-      "organization": {
-        "_id": "6508ab2b349930913196378b",
-        "name": "NationalUniversityofSingapore",
-        "fullname": "National University of Singapore",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/630ca0817dacb93b33506ce7/ZYUmpSMsa5Whihw3me2Bw.png"
-      },
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "featuredOn": "2026-12-11"
     },
     {
       "arxiv": "2612.05701",
@@ -379,6 +358,27 @@
       },
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "featuredOn": "2026-12-08"
+    },
+    {
+      "arxiv": "2612.15631",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "abstract": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
+      "upvotes": 88,
+      "authors": [
+        "Zekai Zhang",
+        "Yanran Zhang",
+        "Shengming Yin"
+      ],
+      "authorCount": 8,
+      "organization": {
+        "_id": "64c8b5837fe12ecd0a7e92eb",
+        "name": "Qwen",
+        "fullname": "Qwen",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6215ca5692c0ecfba9186921/hrRM50-6XcdWgg2AKpENG.jpeg"
+      },
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "featuredOn": "2026-12-11"
     },
     {
       "arxiv": "2612.09310",
@@ -406,7 +406,7 @@
       "url": "https://arxiv.org/abs/2612.12838",
       "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
       "abstract": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. In each task, an agent has up to 12 hours to improve a working method with a self-check on visible inputs, and a separate verifier then executes the submitted method once on hidden inputs, so that the score measures whether the improvement generalizes. The tasks are contributed by more than 130 domain experts from 50 institutions, and each task passes four stages of review before it is admitted. Scores are reported on a common scale on which the starter scores 0, a measured reference solution scores 60, and a justified ceiling scores 100. Among the 19 model-harness systems that we evaluate, the strongest system, GPT-6.2 Astra with Codex, obtains a mean score of 48.7 out of 100, which leaves substantial room for improvement. Every system scores lower on the hidden inputs than on the visible ones, and the decrease is smallest for the Claude models. Stronger systems still improve many tasks even when starting from the strongest available submission, whereas a weaker system rarely does. Code, public tasks, and the leaderboard are available at https://rsi-exam.ai.",
-      "upvotes": 83,
+      "upvotes": 85,
       "authors": [
         "Xinyu Ye",
         "Kaiwen Xiong",
@@ -427,7 +427,7 @@
       "url": "https://arxiv.org/abs/2612.04464",
       "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
       "abstract": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, requiring agents to carry company procedures through dependent steps and maintain progress across responsibilities as new events arrive. We combine expert review and solvability checks with programmatic verification of business outcomes, prohibited actions, and temporal constraints. A workday is solved only when all required responsibilities are completed and no prohibited action occurs. Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon solves 55.4%, while 13 models remain below 20%. These results reveal a substantial gap between current frontier agents and the reliability required to carry out organizational work autonomously.",
-      "upvotes": 82,
+      "upvotes": 83,
       "authors": [
         "Yingpeng Ma",
         "Yifei Leng",
@@ -444,25 +444,62 @@
       "featuredOn": "2026-12-07"
     },
     {
-      "arxiv": "2612.15631",
-      "url": "https://arxiv.org/abs/2612.15631",
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "abstract": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
-      "upvotes": 79,
+      "arxiv": "2612.11463",
+      "url": "https://arxiv.org/abs/2612.11463",
+      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+      "abstract": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by continuous-time encoding and bespoke hardware-efficient kernels. Pretrained in two stages---first on 20B image-text pairs, then on 5B image-text and 1M-hour video-text data (captions and QA)---CausalViT serves as a standalone, transferable visual backbone. To further cut downstream LLM prefill cost, we pair it with PatchSelector, a query-independent sparse token selector over CausalViT's contextualized features, and dense-to-sparse on-policy distillation (D2S-OPD). Under fair comparisons, CausalViT surpasses mainstream vision encoders across image retrieval, image understanding (+3.40 average), and frozen-encoder long-video benchmarks, while PatchSelector removes 60%-75% of visual tokens with near-lossless accuracy and delivers a 2.23x LLM prefill speedup at 256K context. These results establish CausalViT as a scalable, drop-in causal vision backbone for image understanding, hour-long video reasoning, live video streams, and multi-turn multimodal agents.",
+      "upvotes": 76,
       "authors": [
-        "Zekai Zhang",
-        "Yanran Zhang",
-        "Shengming Yin"
+        "Muxi Diao",
+        "Lele Yang",
+        "Jiankang Chen"
       ],
-      "authorCount": 8,
+      "authorCount": 22,
       "organization": {
-        "_id": "64c8b5837fe12ecd0a7e92eb",
-        "name": "Qwen",
-        "fullname": "Qwen",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6215ca5692c0ecfba9186921/hrRM50-6XcdWgg2AKpENG.jpeg"
+        "_id": "662c559b322afcbae51b3c8b",
+        "name": "KlingTeam",
+        "fullname": "KlingAI Research",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/60e272ca6c78a8c122b12127/ZQV1aKLUDPf2rUcxxAqj6.jpeg"
       },
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "featuredOn": "2026-12-11"
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "featuredOn": "2026-12-10"
+    },
+    {
+      "arxiv": "2612.17072",
+      "url": "https://arxiv.org/abs/2612.17072",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "abstract": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost (0.88 vs. 192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+      "upvotes": 74,
+      "authors": [
+        "Peiyan Li",
+        "Tianyi Xia",
+        "Yunfan Lou"
+      ],
+      "authorCount": 37,
+      "organization": null,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "featuredOn": "2026-12-14"
+    },
+    {
+      "arxiv": "2612.13820",
+      "url": "https://arxiv.org/abs/2612.13820",
+      "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+      "abstract": "Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' ability to perceive the full range of human states untested. We introduce PsyPhys-Bench, a systematic evaluation of both kinds of cues: 10,110 test items from 21 public datasets that cover six facial and physiological signals, with physiological labels from contact sensors, and three states that depend on these signals. Across 31 VLMs, emotion and eye state are recognized well above chance and gaze partly, but physiological estimates do not follow the contact sensors (r leq 0.17), regardless of model size or thinking mode. States follow the same split: driver attention, which depends on gaze, is judged above chance in nearly every run, while recent exercise, which depends on heart rate, is recognized in almost none. Given the measured heart rate as text, three large VLMs do recognize recent exercise, so the failure lies in perception. The pulse and breathing are present in the input frames but are lost in the visual encoder, whose early layers suppress the small color change of the pulse, and no component before the language model compares neighboring frames. PsyPhys-VLM adds skin-color averaging and frame comparison alongside the encoder of a 2B VLM. On held-out datasets, it outperforms every evaluated VLM on heart rate (4.9 bpm mean error) and respiration, and it recognizes recent exercise from its own readings at 60.9% balanced accuracy, compared with at most 52.7% for the VLMs.",
+      "upvotes": 74,
+      "authors": [
+        "Yifei Li",
+        "Juncheng Yan",
+        "Naichuan Zheng"
+      ],
+      "authorCount": 11,
+      "organization": {
+        "_id": "6af1eaef7efe2cc62aebd0da",
+        "name": "FacePhys",
+        "fullname": "FacePhysAI",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/620f5a1c3f76c50e6458a9b6/D5GD2Qt4daQ4LylUA0cZO.png"
+      },
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "featuredOn": "2026-12-10"
     },
     {
       "arxiv": "2612.04349",
@@ -486,32 +523,32 @@
       "featuredOn": "2026-12-03"
     },
     {
-      "arxiv": "2612.11463",
-      "url": "https://arxiv.org/abs/2612.11463",
-      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
-      "abstract": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by continuous-time encoding and bespoke hardware-efficient kernels. Pretrained in two stages---first on 20B image-text pairs, then on 5B image-text and 1M-hour video-text data (captions and QA)---CausalViT serves as a standalone, transferable visual backbone. To further cut downstream LLM prefill cost, we pair it with PatchSelector, a query-independent sparse token selector over CausalViT's contextualized features, and dense-to-sparse on-policy distillation (D2S-OPD). Under fair comparisons, CausalViT surpasses mainstream vision encoders across image retrieval, image understanding (+3.40 average), and frozen-encoder long-video benchmarks, while PatchSelector removes 60%-75% of visual tokens with near-lossless accuracy and delivers a 2.23x LLM prefill speedup at 256K context. These results establish CausalViT as a scalable, drop-in causal vision backbone for image understanding, hour-long video reasoning, live video streams, and multi-turn multimodal agents.",
-      "upvotes": 65,
+      "arxiv": "2612.19038",
+      "url": "https://arxiv.org/abs/2612.19038",
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "abstract": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
+      "upvotes": 69,
       "authors": [
-        "Muxi Diao",
-        "Lele Yang",
-        "Jiankang Chen"
+        "Dingkang Liang",
+        "Sifan Tu",
+        "Yilin Zhao"
       ],
-      "authorCount": 22,
+      "authorCount": 8,
       "organization": {
-        "_id": "662c559b322afcbae51b3c8b",
-        "name": "KlingTeam",
-        "fullname": "KlingAI Research",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/60e272ca6c78a8c122b12127/ZQV1aKLUDPf2rUcxxAqj6.jpeg"
+        "_id": "6af42a5f11469c47fb586796",
+        "name": "ArcheOne-AI",
+        "fullname": "ArcheOne-AI",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/67467b5979406f42a14517e9/ILoHdVzDjb0mdclAuIZE4.png"
       },
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "featuredOn": "2026-12-10"
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "featuredOn": "2026-12-15"
     },
     {
       "arxiv": "2612.03900",
       "url": "https://arxiv.org/abs/2612.03900",
       "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
       "abstract": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over rollouts from the evolving policy. Using black-box rewards, DiffusionPOND ranks rollouts into positive and negative distributions and matches a mixture of the online and negative distributions to the positive target, pulling the generator toward high-reward outputs while pushing it away from low-reward ones. In text-to-image RL at four function evaluations (NFE = 4) on SD3.5-M-Turbo, DiffusionPOND leads few-step baselines on six of seven metrics and ranks among the top two methods on five of seven metrics against 40-step RL baselines. In text-to-video RL at NFE = 4 on Wan2.1, DiffusionPOND outperforms both multi-step and few-step baselines at 1.3B with a VBench score of 84.25, and scales to 14B to improve Gemini-judged test-set video quality by 20.1% over the four-step initialization and 10.9% over the 50-step base model. Scaling further to 33B MiniMax-H3 for joint audio-video RL at NFE = 6, DiffusionPOND effectively reinforces the Pika initialization and achieves competitive performance among open-source few-step H3 models. Beyond bidirectional generators, DiffusionPOND also directly reinforces autoregressive video models, providing a simple and scalable RL framework across few-step generative paradigms. Project page: https://zhenglin-cheng.com/diffusion_pond",
-      "upvotes": 65,
+      "upvotes": 66,
       "authors": [
         "Zhenglin Cheng",
         "Peng Sun",
@@ -528,48 +565,11 @@
       "featuredOn": "2026-12-03"
     },
     {
-      "arxiv": "2612.17072",
-      "url": "https://arxiv.org/abs/2612.17072",
-      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-      "abstract": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost (0.88 vs. 192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
-      "upvotes": 64,
-      "authors": [
-        "Peiyan Li",
-        "Tianyi Xia",
-        "Yunfan Lou"
-      ],
-      "authorCount": 37,
-      "organization": null,
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "featuredOn": "2026-12-14"
-    },
-    {
-      "arxiv": "2612.15097",
-      "url": "https://arxiv.org/abs/2612.15097",
-      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
-      "abstract": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into the same bi-encoder model. WeMM-Embedding-Omni achieves state-of-the-art performance across extensive public evaluations. Our 35B-A3B model reaches 65.4 on MMEB-v3, significantly surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on the MAEB audio and MVEB audio--visual video benchmarks, with joint audio--visual encoding consistently improving over visual-only representations. It also leads omnimodal models on MIEB-lite and MTEB retrieval, and shows solid generalization in our initial exploration of closed-set decision-making. On in-house tasks across real-world WeChat applications, the models deliver substantial gains over strong baselines. We release the model weights and code to facilitate future research.",
-      "upvotes": 62,
-      "authors": [
-        "Junjie Zhou",
-        "Ke Mei",
-        "Lei Li"
-      ],
-      "authorCount": 12,
-      "organization": {
-        "_id": "66543b6e420092799d2f625c",
-        "name": "tencent",
-        "fullname": "Tencent",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/5dd96eb166059660ed1ee413/Lp3m-XLpjQGwBItlvn69q.png"
-      },
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "featuredOn": "2026-12-10"
-    },
-    {
       "arxiv": "2612.11712",
       "url": "https://arxiv.org/abs/2612.11712",
       "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
       "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.",
-      "upvotes": 62,
+      "upvotes": 64,
       "authors": [
         "Zehan Zheng",
         "Wei Cao",
@@ -586,32 +586,32 @@
       "featuredOn": "2026-12-09"
     },
     {
-      "arxiv": "2612.02084",
-      "url": "https://arxiv.org/abs/2612.02084",
-      "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
-      "abstract": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response. We present Sage-Interaction, an interaction omni-model that combines full-duplex communication with agentic task delegation through asynchronous background execution. To train Sage-Interaction, we develop a role-playing multi-agent system that generates interaction data from real-world scenarios, such as travel planning and scientific calculation. We further introduce an asymmetric objective for audio-video supervision to account for denser audio signals and sparser video signals. At inference time, a real-time frontend delegates longer-running tasks to a backend while continuing to interact with the user; the frontend then incorporates returned results into the ongoing conversation. Across full-duplex audio evaluations, Sage-Interaction achieves state-of-the-art performance on FD-Bench V1.5 with an aggregate score of 80.73 and a turn-taking latency of 1.29 seconds. It also achieves strong performance on streaming video understanding, leading open-source video models. On agentic tasks, it achieves state-of-the-art delegation F1 on Daily Delegation, with a time-to-speech latency of 1.02 seconds.",
-      "upvotes": 62,
+      "arxiv": "2612.15097",
+      "url": "https://arxiv.org/abs/2612.15097",
+      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+      "abstract": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into the same bi-encoder model. WeMM-Embedding-Omni achieves state-of-the-art performance across extensive public evaluations. Our 35B-A3B model reaches 65.4 on MMEB-v3, significantly surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on the MAEB audio and MVEB audio--visual video benchmarks, with joint audio--visual encoding consistently improving over visual-only representations. It also leads omnimodal models on MIEB-lite and MTEB retrieval, and shows solid generalization in our initial exploration of closed-set decision-making. On in-house tasks across real-world WeChat applications, the models deliver substantial gains over strong baselines. We release the model weights and code to facilitate future research.",
+      "upvotes": 63,
       "authors": [
-        "Luxin Xu",
-        "Zhiqiu Zhang",
-        "Song Dai"
+        "Junjie Zhou",
+        "Ke Mei",
+        "Lei Li"
       ],
-      "authorCount": 17,
+      "authorCount": 12,
       "organization": {
-        "_id": "6a4fb75a1c66dbf208e7ddb6",
-        "name": "Shanghai-AI-Laboratory",
-        "fullname": "Shanghai AI Laboratory",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65cd955637be1841d0b75397/Rao_Kq6NMtTVfSqLUIR4k.webp"
+        "_id": "66543b6e420092799d2f625c",
+        "name": "tencent",
+        "fullname": "Tencent",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/5dd96eb166059660ed1ee413/Lp3m-XLpjQGwBItlvn69q.png"
       },
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "featuredOn": "2026-12-02"
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "featuredOn": "2026-12-10"
     },
     {
       "arxiv": "2612.07395",
       "url": "https://arxiv.org/abs/2612.07395",
       "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
       "abstract": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization. For training, our context-parallel system, MagiSparse, balances causal workloads and overlaps mask-aware, hierarchical KV communication with computation at low compute-unit cost. Deployed in every attention layer of MiniMax-M4, MSA2 reduces the per-token, per-layer KV cache by 4 times over MiniMax-M3 and achieves 4.48 times and 8.00 times the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.",
-      "upvotes": 60,
+      "upvotes": 61,
       "authors": [
         "Xunhao Lai",
         "Vito Zhang",
@@ -691,25 +691,25 @@
       "featuredOn": "2026-12-09"
     },
     {
-      "arxiv": "2612.02356",
-      "url": "https://arxiv.org/abs/2612.02356",
-      "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
-      "abstract": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer. The ecosystem standardizes over 10,000 medical components, combining open-source domain resources with runtime controls extracted from published studies. It audits each component for runnability and safety, and links dependencies, compatibility, and alternatives in a relation graph. For each task, the composer queries this graph to assemble a candidate agent, and an independent evaluator reviews trial runs to guide revisions before verified configurations return to the ecosystem for reuse. We applied Sage-Med-Harness in five case studies spanning cancer target prioritization, clinical trial analysis, viral genomics, clinical diagnosis, and digital pathology. Notably, assembled agents surpassed the per-rank best of 74 nucleotide foundation models across all five viral taxonomic ranks on ViroBench (85.8% versus 76.0% Macro-F1), and reproduced AI-based PD-L1 whole-slide scoring with 0.930 intraclass correlation against pathologist scores. More broadly, Sage-Med-Harness turns community-wide biomedical advances and verified workflows into an open, continually evolving foundation for generalist medical AI.",
-      "upvotes": 57,
+      "arxiv": "2612.18627",
+      "url": "https://arxiv.org/abs/2612.18627",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "abstract": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.",
+      "upvotes": 56,
       "authors": [
-        "Jiashi Lin",
-        "Jianghan Shen",
-        "Chenyu Wang"
+        "Yixian Zhang",
+        "Yi Nie",
+        "Zuojun Li"
       ],
-      "authorCount": 34,
+      "authorCount": 32,
       "organization": {
-        "_id": "6a4fb75a1c66dbf208e7ddb6",
-        "name": "Shanghai-AI-Laboratory",
-        "fullname": "Shanghai AI Laboratory",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65cd955637be1841d0b75397/Rao_Kq6NMtTVfSqLUIR4k.webp"
+        "_id": "689ea978824b212c988bc8f5",
+        "name": "RLinf",
+        "fullname": "RLinf",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/689ea8a1a73ecc6940dbba3d/T2RGCw18z6lYP1WfkIGJ3.jpeg"
       },
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "featuredOn": "2026-12-02"
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "featuredOn": "2026-12-14"
     },
     {
       "arxiv": "2612.11533",
@@ -752,27 +752,6 @@
       },
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "featuredOn": "2026-12-04"
-    },
-    {
-      "arxiv": "2612.18627",
-      "url": "https://arxiv.org/abs/2612.18627",
-      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-      "abstract": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.",
-      "upvotes": 51,
-      "authors": [
-        "Yixian Zhang",
-        "Yi Nie",
-        "Zuojun Li"
-      ],
-      "authorCount": 32,
-      "organization": {
-        "_id": "689ea978824b212c988bc8f5",
-        "name": "RLinf",
-        "fullname": "RLinf",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/689ea8a1a73ecc6940dbba3d/T2RGCw18z6lYP1WfkIGJ3.jpeg"
-      },
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "featuredOn": "2026-12-14"
     },
     {
       "arxiv": "2612.10935",
@@ -836,6 +815,27 @@
       },
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "featuredOn": "2026-12-04"
+    },
+    {
+      "arxiv": "2612.02557",
+      "url": "https://arxiv.org/abs/2612.02557",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "abstract": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%. In addition, Neso-27B shows strong robustness to various task perturbations, obtaining 67.8% and 68.2% success rates on the Spatial subsets of LIBERO-Plus and LIBERO-PRO, respectively. More surprisingly, although trained only on a single-arm Franka in simulation, it achieves 60.0% zero-shot success rate on the general-pickup task of RoboDojo (dual-arm ARX-X5 in simulation) and succeeds in 12 of 40 trials on four unseen real-robot tasks (OpenARM). This study provides an efficient approach for robot-use agent training, showing promising potential for scaling and generalizing to demanding real-world tasks",
+      "upvotes": 49,
+      "authors": [
+        "Kehan Li",
+        "Kun Xiang",
+        "Zesen Cheng"
+      ],
+      "authorCount": 16,
+      "organization": {
+        "_id": "6b0e473ef972d87b4f43f5b4",
+        "name": "molinx-ai",
+        "fullname": "MolinX",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6ad9df6592dc8a0a3c39a8e8/xwa7WioRXPhfx2gAKmp1o.png"
+      },
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "featuredOn": "2026-12-03"
     }
   ]
 }
