@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T09:11:07.714Z",
+  "generatedAt": "2026-12-26T08:47:12.541Z",
   "source": "Hugging Face Daily Papers API",
   "window": {
-    "from": "2026-12-12",
-    "to": "2026-12-25",
+    "from": "2026-12-13",
+    "to": "2026-12-26",
     "days": 14
   },
   "note": "추천 수(upvotes) 내림차순. 초록은 원문 그대로이므로 요약의 근거로 쓸 것.",
@@ -35,7 +35,7 @@
       "url": "https://arxiv.org/abs/2612.39766",
       "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
       "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
-      "upvotes": 213,
+      "upvotes": 229,
       "authors": [
         "Yuxuan Zhang",
         "Yiwen Xie",
@@ -56,7 +56,7 @@
       "url": "https://arxiv.org/abs/2612.37536",
       "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
       "abstract": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
-      "upvotes": 209,
+      "upvotes": 213,
       "authors": [
         "Heng You",
         "Jinyi Liu",
@@ -77,7 +77,7 @@
       "url": "https://arxiv.org/abs/2612.34628",
       "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
       "abstract": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.",
-      "upvotes": 201,
+      "upvotes": 203,
       "authors": [
         "Xinglang Zhang",
         "Hang Li",
@@ -98,7 +98,7 @@
       "url": "https://arxiv.org/abs/2612.23279",
       "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
       "abstract": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 languages), EchoOfDysarthria (dysarthric speech) and RuASD (Russian under realistic channels). We release the model, code, data and the Arena.",
-      "upvotes": 163,
+      "upvotes": 165,
       "authors": [
         "Kirill Borodin",
         "Maxim Maslov",
@@ -150,6 +150,48 @@
       },
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "featuredOn": "2026-12-15"
+    },
+    {
+      "arxiv": "2612.18102",
+      "url": "https://arxiv.org/abs/2612.18102",
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "abstract": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped.",
+      "upvotes": 141,
+      "authors": [
+        "Yiyang Chen",
+        "Longfei Chen",
+        "Junjie Li"
+      ],
+      "authorCount": 9,
+      "organization": {
+        "_id": "628735cbc83a2d6ab8d14a66",
+        "name": "Tsinghua",
+        "fullname": "Tsinghua University",
+        "avatar": "/avatars/orgs/628735cbc83a2d6ab8d14a66.svg"
+      },
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "featuredOn": "2026-12-22"
+    },
+    {
+      "arxiv": "2612.41291",
+      "url": "https://arxiv.org/abs/2612.41291",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "abstract": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.",
+      "upvotes": 136,
+      "authors": [
+        "Yuanhang Xiao",
+        "Weijia Zhang",
+        "Qiyi Wang"
+      ],
+      "authorCount": 93,
+      "organization": {
+        "_id": "6ad6ce469088d006a33f97f1",
+        "name": "suyoumo",
+        "fullname": "3dgameagentbench",
+        "avatar": "/avatars/orgs/6ad6ce469088d006a33f97f1.svg"
+      },
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "featuredOn": "2026-12-25"
     },
     {
       "arxiv": "2612.12272",
@@ -240,6 +282,27 @@
       "featuredOn": "2026-12-17"
     },
     {
+      "arxiv": "2612.41450",
+      "url": "https://arxiv.org/abs/2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+      "upvotes": 108,
+      "authors": [
+        "Yuxuan Zhang",
+        "Haoxiang Cao",
+        "Weicheng Gu"
+      ],
+      "authorCount": 62,
+      "organization": {
+        "_id": "69d62cbdf7867b1e118f3eae",
+        "name": "NAIL-Group",
+        "fullname": "Natural and Artificial Intelligence Lab",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/691e5f168f82cd99d66df74d/rzTMt3tlNbE-I0sVgFiSi.png"
+      },
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "featuredOn": "2026-12-25"
+    },
+    {
       "arxiv": "2612.20313",
       "url": "https://arxiv.org/abs/2612.20313",
       "title": "NexTron: Next-Generation Training Engine for Frontier Models",
@@ -286,7 +349,7 @@
       "url": "https://arxiv.org/abs/2612.37079",
       "title": "Parallelizing Flows for One-Pass Action Generation",
       "abstract": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks at staggered noise levels. At each replanning step, it advances the chunks in parallel with a single forward pass, fully denoising the final chunk for execution. As execution progresses, OneFlow introduces streaming alignment to slide the chunks along the advancing action horizon and parallel reconstruction to update them with the latest observation. To further accelerate inference, we introduce a system-level execution engine optimized for our parallel denoising pipeline. Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models. With the execution engine, OneFlow+ delivers up to 30times end-to-end action-generation speedups relative to native implementations, reducing latency to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM.",
-      "upvotes": 93,
+      "upvotes": 94,
       "authors": [
         "Kangye Ji",
         "Yanze Zou",
@@ -324,27 +387,6 @@
       "featuredOn": "2026-12-23"
     },
     {
-      "arxiv": "2612.18102",
-      "url": "https://arxiv.org/abs/2612.18102",
-      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-      "abstract": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped.",
-      "upvotes": 91,
-      "authors": [
-        "Yiyang Chen",
-        "Longfei Chen",
-        "Junjie Li"
-      ],
-      "authorCount": 9,
-      "organization": {
-        "_id": "628735cbc83a2d6ab8d14a66",
-        "name": "Tsinghua",
-        "fullname": "Tsinghua University",
-        "avatar": "/avatars/orgs/628735cbc83a2d6ab8d14a66.svg"
-      },
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "featuredOn": "2026-12-22"
-    },
-    {
       "arxiv": "2612.31363",
       "url": "https://arxiv.org/abs/2612.31363",
       "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
@@ -364,6 +406,22 @@
       },
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "featuredOn": "2026-12-21"
+    },
+    {
+      "arxiv": "2612.31967",
+      "url": "https://arxiv.org/abs/2612.31967",
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "abstract": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design with foundation models, this paper formulates Organizational AGI, shifting the target of general intelligence from a single model to a persistent, self-evolving agent organization that adapts its roles, communication structure, shared memory, and collaboration rules under strict safety controls. We formalize five organizational work levels, a two-axis maturity framework separating organizational autonomy from operational assurance, a four-module reference architecture covering collective cognition, environment execution, organization coordination, and safety governance, and a cost-benefit self-evolution objective ensuring structural updates earn back communication and human review costs. Quantitative analysis across 210 agent architectures and benchmarks shows that adapting communication structures, updating coordination code from past runs, and storing shared collaboration rules help teams outperform fixed pipelines and retain performance when agents are replaced. Even so, sharp accuracy drops on complex enterprise tasks and multi-year simulations show that building reliable long-lived agent organizations remains a major open challenge.",
+      "upvotes": 79,
+      "authors": [
+        "Cheng Yang",
+        "Youjin Wang",
+        "Kun Liu"
+      ],
+      "authorCount": 12,
+      "organization": null,
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "featuredOn": "2026-12-25"
     },
     {
       "arxiv": "2612.17072",
@@ -401,6 +459,22 @@
       },
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "featuredOn": "2026-12-16"
+    },
+    {
+      "arxiv": "2612.32186",
+      "url": "https://arxiv.org/abs/2612.32186",
+      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "abstract": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers. Because downstream recurrent layers also depend on that non-zero sink value, zero-value virtual sinks that work on pure Transformers still induce state drift in hybrid models. This diagnosis leads directly to ReSink, a training-free rule that evaluates only the boundary token from a zero linear state while passing prefix states to all subsequent tokens. ReSink uses no extra KV slots or special tokens, avoids RoPE drift on pinned sinks, and adds under 0.7% latency overhead. Across seven KV eviction policies, three sparse routers, long-video QA, and mid-CoT reasoning, ReSink consistently outperforms prior sink remedies without extra KV slots. It maintains stable perplexity and loop-free generation up to 1M tokens, and integrates directly into unmodified vLLM and SGLang to substantially improve valid goodput.",
+      "upvotes": 74,
+      "authors": [
+        "Mingfei Lu",
+        "Xixuan Hao",
+        "Zinuo Li"
+      ],
+      "authorCount": 5,
+      "organization": null,
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "featuredOn": "2026-12-25"
     },
     {
       "arxiv": "2612.19038",
@@ -466,6 +540,27 @@
       "featuredOn": "2026-12-18"
     },
     {
+      "arxiv": "2612.32044",
+      "url": "https://arxiv.org/abs/2612.32044",
+      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+      "abstract": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history. Experiments on cross-modal and vision-centric continual learning benchmarks show DiGPro consistently reduces forgetting and attains competitive final results. Project repository: https://github.com/AMAP-ML/DiGPro.",
+      "upvotes": 64,
+      "authors": [
+        "Chengxiang Huang",
+        "Haopeng Zhang",
+        "Yuzhe Han"
+      ],
+      "authorCount": 7,
+      "organization": {
+        "_id": "67d11771890254196d3174e5",
+        "name": "GD-ML",
+        "fullname": "AMAP-ML",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/67d116c47be76de1a40873ca/s5ukAx9E36ZZIKvbpBRi4.png"
+      },
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "featuredOn": "2026-12-24"
+    },
+    {
       "arxiv": "2612.29132",
       "url": "https://arxiv.org/abs/2612.29132",
       "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
@@ -487,25 +582,25 @@
       "featuredOn": "2026-12-18"
     },
     {
-      "arxiv": "2612.32044",
-      "url": "https://arxiv.org/abs/2612.32044",
-      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-      "abstract": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history. Experiments on cross-modal and vision-centric continual learning benchmarks show DiGPro consistently reduces forgetting and attains competitive final results. Project repository: https://github.com/AMAP-ML/DiGPro.",
-      "upvotes": 63,
+      "arxiv": "2612.35112",
+      "url": "https://arxiv.org/abs/2612.35112",
+      "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+      "abstract": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through plugin-level recursive self-improvement. Specifically, a step proposer reads a task agent's sessions and edits the plugins, using sources that human supply on request, and validation tasks periodically decide whether the edited library is kept or rolled back. An outer proposer further revises the strategy that guides later step proposers, which lets the evolution mechanism evolve itself. The engine also guards against fitting plugins to individual tasks and isolates roles and services. Evolved with Qwen3.8-27B, med-e1 consistently improves the agent on MedXpertQA, HealthBench Professional, and MentalHealthBench over the same agent without plugins. The evolved plugins also transfer to base models from several other model families. These results show that integrating generalizable medical plugins is an effective way to improve the performance of medical agents. We release the engine and the plugin library, and hope to build an open ecosystem of action infrastructure for medical agents together with the community.",
+      "upvotes": 62,
       "authors": [
-        "Chengxiang Huang",
-        "Haopeng Zhang",
-        "Yuzhe Han"
+        "Huihui Xu",
+        "Lei Chen",
+        "Pengcheng Chen"
       ],
-      "authorCount": 7,
+      "authorCount": 50,
       "organization": {
-        "_id": "67d11771890254196d3174e5",
-        "name": "GD-ML",
-        "fullname": "AMAP-ML",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/67d116c47be76de1a40873ca/s5ukAx9E36ZZIKvbpBRi4.png"
+        "_id": "642ee309ffd6084c6a61ec73",
+        "name": "HKUCDS",
+        "fullname": "University of Hong Kong",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/642ee2255bdf38b7b34db902/q9WZczVB9YltWHXFBVgzm.png"
       },
-      "publishedAt": "2026-12-19T00:00:00.000Z",
-      "featuredOn": "2026-12-24"
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "featuredOn": "2026-12-23"
     },
     {
       "arxiv": "2612.10994",
@@ -529,22 +624,22 @@
       "featuredOn": "2026-12-21"
     },
     {
-      "arxiv": "2612.35112",
-      "url": "https://arxiv.org/abs/2612.35112",
-      "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-      "abstract": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through plugin-level recursive self-improvement. Specifically, a step proposer reads a task agent's sessions and edits the plugins, using sources that human supply on request, and validation tasks periodically decide whether the edited library is kept or rolled back. An outer proposer further revises the strategy that guides later step proposers, which lets the evolution mechanism evolve itself. The engine also guards against fitting plugins to individual tasks and isolates roles and services. Evolved with Qwen3.8-27B, med-e1 consistently improves the agent on MedXpertQA, HealthBench Professional, and MentalHealthBench over the same agent without plugins. The evolved plugins also transfer to base models from several other model families. These results show that integrating generalizable medical plugins is an effective way to improve the performance of medical agents. We release the engine and the plugin library, and hope to build an open ecosystem of action infrastructure for medical agents together with the community.",
+      "arxiv": "2612.35514",
+      "url": "https://arxiv.org/abs/2612.35514",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills into an agent-free generator yields ~600K episodes for agentic sim-to-real (53/60 real trials); running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.",
       "upvotes": 61,
       "authors": [
-        "Huihui Xu",
-        "Lei Chen",
-        "Pengcheng Chen"
+        "Runpei Dong",
+        "Xialin He",
+        "Saurabh Gupta"
       ],
-      "authorCount": 50,
+      "authorCount": 4,
       "organization": {
-        "_id": "642ee309ffd6084c6a61ec73",
-        "name": "HKUCDS",
-        "fullname": "University of Hong Kong",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/642ee2255bdf38b7b34db902/q9WZczVB9YltWHXFBVgzm.png"
+        "_id": "68d5924a76c6b4bfe8b4ab60",
+        "name": "Amazon-FAR",
+        "fullname": "Amazon Frontier AI & Robotics",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/68251d059667f9f347003874/YPxVjC8rCyexwo42cznvE.png"
       },
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "featuredOn": "2026-12-23"
@@ -571,32 +666,11 @@
       "featuredOn": "2026-12-21"
     },
     {
-      "arxiv": "2612.35514",
-      "url": "https://arxiv.org/abs/2612.35514",
-      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-      "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills into an agent-free generator yields ~600K episodes for agentic sim-to-real (53/60 real trials); running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.",
-      "upvotes": 60,
-      "authors": [
-        "Runpei Dong",
-        "Xialin He",
-        "Saurabh Gupta"
-      ],
-      "authorCount": 4,
-      "organization": {
-        "_id": "68d5924a76c6b4bfe8b4ab60",
-        "name": "Amazon-FAR",
-        "fullname": "Amazon Frontier AI & Robotics",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/68251d059667f9f347003874/YPxVjC8rCyexwo42cznvE.png"
-      },
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "featuredOn": "2026-12-23"
-    },
-    {
       "arxiv": "2612.29238",
       "url": "https://arxiv.org/abs/2612.29238",
       "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
       "abstract": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interface, records unsupported controls, and evaluates all outputs as videos, enabling capability-level comparison across paradigms. WorldAtlas measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, with additional long-horizon revisitation tests for memory. We audit metrics for discriminative power, robustness, redundancy, and agreement with human judgments, and introduce complementary measures where existing metrics leave gaps. Across 44 models/variants and 113 leaderboard runs, we find a recurring tension between perceptual fidelity and world consistency: strong visual quality often accompanies weak camera control or implausible dynamics. Interactive rollouts can remain locally smooth while losing action fidelity and scene recoverability. Among 19 models evaluated at both 30 and 60 seconds, strict action accuracy decreases for 18 and rendering recovery for 17. WorldAtlas reframes progress toward world intelligence as reconciling open-ended generation with the physical and causal constraints of a persistent world.",
-      "upvotes": 60,
+      "upvotes": 61,
       "authors": [
         "Juanxi Tian",
         "Jiadong Hou",
@@ -659,7 +733,7 @@
       "url": "https://arxiv.org/abs/2612.21487",
       "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
       "abstract": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we observe that these two primitives have competing strengths. Independent sampling explores more diverse solutions, but cannot leverage prior failures. Sequential revision depends on prior failures, but becomes less diverse and is often trapped by failed reasoning. We systematically study four methods to combine the predictions of independent and sequential sampling strategies. We propose Failure Logit Extrapolation (FLEx), a simple, training-free, contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially. Across six math, coding, and instruction-following benchmarks, and eight models ranging from 4B to 235B parameters, FLEx improves solve@8 over independent sampling by 3.3pp and 11.5pp over sequential sampling on average. On the four mathematics benchmarks, it also increases answer diversity, measured by the fraction of unique answers, by 5.9pp; on problems that all three methods fail to solve, this diversity advantage grows to 7.3pp. Its gains consistently increase as more failed attempts are retained in its context and as more sampling budget is provided. Finally, FLEx directly benefits post-training pipelines. When used for rejection sampling, FLEx-collected trajectories result in higher downstream accuracy than independently sampled trajectories. Project page: https://zwcolin.github.io/flex/",
-      "upvotes": 57,
+      "upvotes": 58,
       "authors": [
         "Zirui Wang",
         "Shishir G. Patil",
@@ -680,7 +754,7 @@
       "url": "https://arxiv.org/abs/2612.39625",
       "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
       "abstract": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.",
-      "upvotes": 55,
+      "upvotes": 56,
       "authors": [
         "Venus Team",
         "Weizhi Chen",
@@ -697,62 +771,32 @@
       "featuredOn": "2026-12-24"
     },
     {
-      "arxiv": "2612.31967",
-      "url": "https://arxiv.org/abs/2612.31967",
-      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-      "abstract": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design with foundation models, this paper formulates Organizational AGI, shifting the target of general intelligence from a single model to a persistent, self-evolving agent organization that adapts its roles, communication structure, shared memory, and collaboration rules under strict safety controls. We formalize five organizational work levels, a two-axis maturity framework separating organizational autonomy from operational assurance, a four-module reference architecture covering collective cognition, environment execution, organization coordination, and safety governance, and a cost-benefit self-evolution objective ensuring structural updates earn back communication and human review costs. Quantitative analysis across 210 agent architectures and benchmarks shows that adapting communication structures, updating coordination code from past runs, and storing shared collaboration rules help teams outperform fixed pipelines and retain performance when agents are replaced. Even so, sharp accuracy drops on complex enterprise tasks and multi-year simulations show that building reliable long-lived agent organizations remains a major open challenge.",
-      "upvotes": 54,
+      "arxiv": "2612.35524",
+      "url": "https://arxiv.org/abs/2612.35524",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "abstract": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a file is decoded and read its content from coarse to fine. Its Mind layer solves each question along independent trajectories and, wherever these disagree, measures the files again. We score perception and answers separately on ten backbones, three GPT models and seven open-weight models from 9B to 552B parameters. Over a tools-only agent, Omni-Agent improves perception on hard tasks by 10.1 points and overall answer accuracy by 8.8 points on average, with gains on every backbone. With GPT-6.2-sol it reaches 98.1% perception accuracy and surpasses Claude Code with Claude Opus 5 by 12.5 points on hard tasks.",
+      "upvotes": 55,
       "authors": [
-        "Cheng Yang",
-        "Youjin Wang",
-        "Kun Liu"
-      ],
-      "authorCount": 12,
-      "organization": null,
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "featuredOn": "2026-12-25"
-    },
-    {
-      "arxiv": "2612.32186",
-      "url": "https://arxiv.org/abs/2612.32186",
-      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-      "abstract": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers. Because downstream recurrent layers also depend on that non-zero sink value, zero-value virtual sinks that work on pure Transformers still induce state drift in hybrid models. This diagnosis leads directly to ReSink, a training-free rule that evaluates only the boundary token from a zero linear state while passing prefix states to all subsequent tokens. ReSink uses no extra KV slots or special tokens, avoids RoPE drift on pinned sinks, and adds under 0.7% latency overhead. Across seven KV eviction policies, three sparse routers, long-video QA, and mid-CoT reasoning, ReSink consistently outperforms prior sink remedies without extra KV slots. It maintains stable perplexity and loop-free generation up to 1M tokens, and integrates directly into unmodified vLLM and SGLang to substantially improve valid goodput.",
-      "upvotes": 53,
-      "authors": [
-        "Mingfei Lu",
-        "Xixuan Hao",
-        "Zinuo Li"
+        "Hao Fei",
+        "Mingyang Hao",
+        "Tianjie Ju"
       ],
       "authorCount": 5,
-      "organization": null,
-      "publishedAt": "2026-12-19T00:00:00.000Z",
-      "featuredOn": "2026-12-25"
-    },
-    {
-      "arxiv": "2612.34550",
-      "url": "https://arxiv.org/abs/2612.34550",
-      "title": "Ichnia: From General to Medical Deep Research",
-      "abstract": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, and open questions. Each state update is checked against tool outputs to maintain consistency and source traceability. Training combines supervised fine-tuning and reinforcement learning on multi-step research tasks, with trajectories selected for factual accuracy, evidence support, and search quality. Ichnia-med additionally draws on medical literature curated for relevance and timeliness and receives specialized training in medical evidence synthesis. Ichnia-base led agents below 40B parameters across six general benchmarks, scoring 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools. Ichnia-med scored 52.4/100 on MedProbeBench for guideline generation and 20.8/100 on GuideEvo-Bench for guideline revision, leading compact agents and outperforming two of three larger open-weight models on each benchmark. Analysis of execution traces showed that Ichnia reformulated queries in response to new clues and adjusted the balance between search and reading across tasks. We will open-source Ichnia-base and release a subset of our training data to support further research on medical evidence synthesis and guideline updates, helping connect emerging medical evidence with clinical practice.",
-      "upvotes": 53,
-      "authors": [
-        "The Ichnia Project Team"
-      ],
-      "authorCount": 1,
       "organization": {
-        "_id": "68a4291ddb54c3044cf32600",
-        "name": "AQ-MedAI",
-        "fullname": "AQ",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6826eb9bf609dcc6d6c6df52/mOPPxrtf_etoO1rlLBtnV.jpeg"
+        "_id": "6b246646fade70c88d811725",
+        "name": "Omni-Verses",
+        "fullname": "Omni Verses",
+        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/647773a1168cb428e00e9a8f/eGgLIq3dv7raYy4502HVS.png"
       },
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "featuredOn": "2026-12-22"
+      "featuredOn": "2026-12-25"
     },
     {
       "arxiv": "2612.25628",
       "url": "https://arxiv.org/abs/2612.25628",
       "title": "FEAL: The First Exam for Agentic Laboratories",
       "abstract": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detecting compromised data, and stopping safely. We built FEAL's virtual experiments from recorded measurements and instrument setups contributed by laboratories. Agents choose and perform measurements within a fixed budget, interpret the readings, and decide whether to report a result, investigate further, or stop and seek help. Scientists who have run the experiments review how the instruments behave and what counts as a successful run. We tested 12 models on 90 experiment families across 9 fields, with 2317 instances per model covering different specimens or operating conditions. GPT-6 Astra passed every instance in only 15/90 tasks, the highest task pass rate. Across all 90 experiments, 50.1% of classified model failures involved misreading measurements, mistaking artefacts for signal or drawing conclusions from too little evidence. In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents. We release FEAL with 90 experiments and will work with more laboratories to extend the benchmark to the instruments they use and the failures they encounter.",
-      "upvotes": 53,
+      "upvotes": 54,
       "authors": [
         "Renxiong Wang",
         "Jingxuan Fan",
@@ -766,48 +810,6 @@
         "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65d6a5f94c28026a003581b4/uqHyTuNQ8fX7LheVhzPeO.png"
       },
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "featuredOn": "2026-12-18"
-    },
-    {
-      "arxiv": "2612.29408",
-      "url": "https://arxiv.org/abs/2612.29408",
-      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-      "abstract": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.",
-      "upvotes": 51,
-      "authors": [
-        "Hanoona Rasheed",
-        "Mohammed Irfan Kurpath",
-        "Mohamed Atef Abouelhadid"
-      ],
-      "authorCount": 15,
-      "organization": {
-        "_id": "61fb9e24dc607a42af5f193f",
-        "name": "MBZUAI",
-        "fullname": "Mohamed Bin Zayed University of Artificial Intelligence",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1643879908583-603ab5664a944b99e81476e8.jpeg"
-      },
-      "publishedAt": "2026-12-17T18:54:49.000Z",
-      "featuredOn": "2026-12-18"
-    },
-    {
-      "arxiv": "2612.29072",
-      "url": "https://arxiv.org/abs/2612.29072",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "abstract": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.",
-      "upvotes": 50,
-      "authors": [
-        "Zigeng Chen",
-        "Zhenxiong Tan",
-        "Ruonan Yu"
-      ],
-      "authorCount": 4,
-      "organization": {
-        "_id": "6508ab2b349930913196378b",
-        "name": "NationalUniversityofSingapore",
-        "fullname": "National University of Singapore",
-        "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/630ca0817dacb93b33506ce7/ZYUmpSMsa5Whihw3me2Bw.png"
-      },
-      "publishedAt": "2026-12-17T16:26:37.000Z",
       "featuredOn": "2026-12-18"
     }
   ]
